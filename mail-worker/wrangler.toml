@@ -22,18 +22,18 @@ keep_vars = true
 [observability]
 enabled = true
 
-#[[d1_databases]]
-#binding = "db"			# D1 database binding (do not change)
-#database_name = ""		# Your D1 database name
-#database_id = ""		# Your D1 database ID
+[[d1_databases]]
+binding = "db"			# D1 database binding (do not change)
+database_name = "cloud-mail"		# Your D1 database name
+database_id = "8f947262-3cfb-4582-aa9a-adc56b580407"		# Your D1 database ID
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding (do not change)
-#id = ""				# Your KV namespace ID
+[[kv_namespaces]]
+binding = "kv"			# KV binding (do not change)
+id = "1fc9ff958fdb45bf8a948f0e798e6477"				# Your KV namespace ID
 
-#[[r2_buckets]]
-#binding = "r2"			# R2 binding (do not change)
-#bucket_name = ""		# Your R2 bucket name
+[[r2_buckets]]
+binding = "r2"			# R2 binding (do not change)
+bucket_name = "cloud-mail-r2"		# Your R2 bucket name
 
 [assets]
 binding = "assets"
