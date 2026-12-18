@@ -62,11 +62,11 @@ crons = ["0 16 * * *"]	# Daily housekeeping at 16:00 UTC
 #tag = "v1-add-email-agent"
 #new_sqlite_classes = ["EmailAgent"]
 
-#[vars]
-#orm_log = false
-#domain = '["example.com"]'	# Your email domains (array)
-#admin = "admin@example.com"	# Admin email address
-#jwt_secret = ""				# Random string for JWT signing
+[vars]
+orm_log = false
+domain = '["dalaos.com"]'	# Your email domains (array)
+admin = "root@dalaos.com"	# Admin email address
+jwt_secret = "5e56074e-4342-463a-a942-272bc5b78ebe"				# Random string for JWT signing
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
